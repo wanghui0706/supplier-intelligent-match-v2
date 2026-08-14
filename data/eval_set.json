@@ -1,0 +1,306 @@
+[
+  {
+    "id": "eval_001",
+    "query": "找一家能做精密注塑模具的广东供应商，年产值5000万以上，有汽车行业案例",
+    "ground_truth": [
+      "supplier_001",
+      "supplier_042",
+      "supplier_128"
+    ],
+    "conditions": {
+      "category_l3": "注塑模具",
+      "region": "广东",
+      "revenue_min": 5000,
+      "case_keyword": "汽车"
+    },
+    "difficulty": "中等"
+  },
+  {
+    "id": "eval_002",
+    "query": "需要一家靠谱的深圳电子元器件代工厂",
+    "ground_truth": [
+      "supplier_015",
+      "supplier_067",
+      "supplier_089"
+    ],
+    "conditions": {
+      "category_l3": "电子元器件",
+      "region": "深圳"
+    },
+    "difficulty": "简单"
+  },
+  {
+    "id": "eval_003",
+    "query": "推荐几家江浙地区的包装印刷厂，最好服务过食品饮料行业",
+    "ground_truth": [
+      "supplier_023",
+      "supplier_056",
+      "supplier_112"
+    ],
+    "conditions": {
+      "category_l3": "包装印刷",
+      "region": [
+        "浙江",
+        "江苏"
+      ],
+      "case_keyword": "食品"
+    },
+    "difficulty": "中等"
+  },
+  {
+    "id": "eval_004",
+    "query": "找有出口经验的灯具厂",
+    "ground_truth": [
+      "supplier_034",
+      "supplier_078"
+    ],
+    "conditions": {
+      "category_l3": "灯具",
+      "semantic": "出口经验"
+    },
+    "difficulty": "困难"
+  },
+  {
+    "id": "eval_005",
+    "query": "年产值1亿以上的深圳电子厂",
+    "ground_truth": [
+      "supplier_012",
+      "supplier_045",
+      "supplier_091"
+    ],
+    "conditions": {
+      "category_l3": "电子元器件",
+      "region": "深圳",
+      "revenue_min": 10000
+    },
+    "difficulty": "简单"
+  },
+  {
+    "id": "eval_006",
+    "query": "服务过大型快消品牌的包装厂",
+    "ground_truth": [
+      "supplier_029",
+      "supplier_063",
+      "supplier_095"
+    ],
+    "conditions": {
+      "category_l3": "包装印刷",
+      "case_keyword": "快消"
+    },
+    "difficulty": "困难"
+  },
+  {
+    "id": "eval_007",
+    "query": "找一家做精密齿轮的江浙企业，要有ISO认证",
+    "ground_truth": [
+      "supplier_018",
+      "supplier_052",
+      "supplier_088"
+    ],
+    "conditions": {
+      "category_l3": "精密齿轮",
+      "region": [
+        "浙江",
+        "江苏"
+      ],
+      "semantic": "ISO认证"
+    },
+    "difficulty": "中等"
+  },
+  {
+    "id": "eval_008",
+    "query": "推荐靠谱的模具供应商",
+    "ground_truth": [
+      "supplier_007",
+      "supplier_031",
+      "supplier_076"
+    ],
+    "conditions": {
+      "category_l3": "模具",
+      "semantic": "靠谱"
+    },
+    "difficulty": "简单"
+  },
+  {
+    "id": "eval_009",
+    "query": "东莞的CNC加工厂，年产值3000万以上",
+    "ground_truth": [
+      "supplier_011",
+      "supplier_038",
+      "supplier_072"
+    ],
+    "conditions": {
+      "category_l3": "CNC加工",
+      "region": "东莞",
+      "revenue_min": 3000
+    },
+    "difficulty": "简单"
+  },
+  {
+    "id": "eval_010",
+    "query": "找一家做传感器的企业，有新能源行业案例，最好在长三角",
+    "ground_truth": [
+      "supplier_025",
+      "supplier_058",
+      "supplier_099"
+    ],
+    "conditions": {
+      "category_l3": "传感器",
+      "case_keyword": "新能源",
+      "region": [
+        "上海",
+        "江苏",
+        "浙江"
+      ]
+    },
+    "difficulty": "中等"
+  },
+  {
+    "id": "eval_011",
+    "query": "需要国内物流服务，覆盖华南地区",
+    "ground_truth": [
+      "supplier_041",
+      "supplier_065",
+      "supplier_093"
+    ],
+    "conditions": {
+      "category_l3": "国内物流",
+      "region": [
+        "广东",
+        "深圳",
+        "东莞",
+        "佛山"
+      ]
+    },
+    "difficulty": "简单"
+  },
+  {
+    "id": "eval_012",
+    "query": "找一家有IATF16949认证的汽车零部件供应商",
+    "ground_truth": [
+      "supplier_019",
+      "supplier_047",
+      "supplier_081"
+    ],
+    "conditions": {
+      "category_l3": "汽车零部件",
+      "semantic": "IATF16949"
+    },
+    "difficulty": "中等"
+  },
+  {
+    "id": "eval_013",
+    "query": "苏州的塑料制品厂，做工程塑料的",
+    "ground_truth": [
+      "supplier_014",
+      "supplier_037",
+      "supplier_069"
+    ],
+    "conditions": {
+      "category_l3": "工程塑料",
+      "region": "苏州"
+    },
+    "difficulty": "简单"
+  },
+  {
+    "id": "eval_014",
+    "query": "找一家做软包装的工厂，服务过医药客户",
+    "ground_truth": [
+      "supplier_027",
+      "supplier_061",
+      "supplier_097"
+    ],
+    "conditions": {
+      "category_l3": "软包装",
+      "case_keyword": "医药"
+    },
+    "difficulty": "中等"
+  },
+  {
+    "id": "eval_015",
+    "query": "需要一家做工业设计的公司，有家电行业经验",
+    "ground_truth": [
+      "supplier_033",
+      "supplier_055",
+      "supplier_082"
+    ],
+    "conditions": {
+      "category_l3": "工业设计",
+      "case_keyword": "家电"
+    },
+    "difficulty": "中等"
+  },
+  {
+    "id": "eval_016",
+    "query": "找一家做企业软件的IT公司，最好在北京",
+    "ground_truth": [
+      "supplier_022",
+      "supplier_048",
+      "supplier_074"
+    ],
+    "conditions": {
+      "category_l3": "企业软件",
+      "region": "北京"
+    },
+    "difficulty": "简单"
+  },
+  {
+    "id": "eval_017",
+    "query": "佛山的压铸模具厂，年产值5000万以上，有出口业务",
+    "ground_truth": [
+      "supplier_016",
+      "supplier_043",
+      "supplier_071"
+    ],
+    "conditions": {
+      "category_l3": "压铸模具",
+      "region": "佛山",
+      "revenue_min": 5000,
+      "semantic": "出口"
+    },
+    "difficulty": "困难"
+  },
+  {
+    "id": "eval_018",
+    "query": "找一家做检测认证的服务商，能做食品检测",
+    "ground_truth": [
+      "supplier_035",
+      "supplier_059",
+      "supplier_086"
+    ],
+    "conditions": {
+      "category_l3": "检测认证",
+      "case_keyword": "食品"
+    },
+    "difficulty": "中等"
+  },
+  {
+    "id": "eval_019",
+    "query": "需要一家做智能楼宇系统集成的公司，在上海",
+    "ground_truth": [
+      "supplier_028",
+      "supplier_051",
+      "supplier_079"
+    ],
+    "conditions": {
+      "category_l3": "智能楼宇",
+      "region": "上海"
+    },
+    "difficulty": "简单"
+  },
+  {
+    "id": "eval_020",
+    "query": "找一家做塑料零件的工厂，服务过汽车行业，年产值1亿以上",
+    "ground_truth": [
+      "supplier_013",
+      "supplier_046",
+      "supplier_068"
+    ],
+    "conditions": {
+      "category_l3": "塑料零件",
+      "case_keyword": "汽车",
+      "revenue_min": 10000
+    },
+    "difficulty": "困难"
+  }
+]
